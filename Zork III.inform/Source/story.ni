@@ -11,10 +11,6 @@ Include Version 1 of Zork Library by Alex Proudfoot.
 
 Part - Setting
 
-Chapter - TBD
-
-There is a region called TBD.
-
 Section - Locations
 
 Start is a room.
