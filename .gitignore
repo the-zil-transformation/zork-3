@@ -1,4 +1,7 @@
-/.vscode
-*.code-workspace
-*.zap
-*.z[0-9]
+*.inform/manifest.plist
+*.inform/Metadata.iFiction
+*.inform/Release.blurb
+*.inform/Settings.plist
+*.inform/Skein.skein
+*.materials/Release
+*.materials/Extensions/Reserved
